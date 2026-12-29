@@ -45,16 +45,20 @@ What does Haraway mean by "The Trouble" in "Staying with the Trouble"?
 
 As discussed above, she starts by looking to the origins of the term "Trouble". It has origins in the French: "to stir up", "to make cloudy", "to disturb". Our task in this moment, according to Haraway, is "To stay with the Trouble" -- to both to "stir up potent response" to devastating events and also to do the work of settling troubled waters where appropriate. So we are both to be trouble-makers and trouble-solvers it seems. 
 
-What do we associate with this metaphor of things being "stirred up" or "made cloudy" (or not). It's a metaphor that for me evokes instability, uncertainty, chaos. In cloudiness there's also a sense of it being difficulty to see; water, once transparent becomes opaque when made cloudy. To "stir up" is also a dynamic metaphor -- I think of stirring a glass with sediment, a swirl of movement. 
+What do I associate with this metaphor of things being "stirred up" or "made cloudy" (or not). It's a metaphor that for me evokes instability, uncertainty, chaos. In cloudiness there's also a sense of it being difficult to see; water, once transparent becomes opaque when made cloudy. To "stir up" is also a dynamic metaphor -- I think of stirring a glass with sediment, a swirl of movement, or maybe the possibility of dissolving; it is impossible to tell where things will land eventually. 
 
-To what does this metaphor correspond, for Haraway? What is the trouble we face? By implication later in the Introduction, Haraway points to "the horrors of the Anthropocene and the Capitalocene", terms I will need to unpack more. 
+It's an evocative metaphor to wonder about; even more than when Haraway was writing in 2016, it does feel like we live in a paritcularly *uncertain* time. There are unique consequences to uncertainty itself, and particular approaches it might demand. I am thinking of [this](https://www.akademie-solitude.de/en/call-for-web-residencies-no-23-what-if/) call for art I saw recently, which references *Parable of the Sewer* and requests "manuals" for uncertain times.
+
+For Haraway, what does this metaphor apply to? What is the Trouble we face? Later in the Introduction, Haraway points mainly to "the horrors of the Anthropocene and the Capitalocene". I will need to unpack these terms further. 
 </div>
 
 <div class="reflection" id="staying_with_trouble">
 
 ### Staying with the Trouble
 
-We are tempted to address trouble in terms of making an imagined future safe, of stopping something from happening that looms in the future. 
+So, if we have some sense of "The Trouble", what does Haraway mean by suggesting that we "Stay with the Trouble". Haraway defines her approach in part in contrast -- by defining what "staying with the trouble" is *not*. At the outset, she notes: 
+
+> We are tempted to address trouble in terms of making an imagined future safe, of stopping something from happening that looms in the future. 
 
 Staying with the trouble does not require such a relationship to times called the future. 
 
