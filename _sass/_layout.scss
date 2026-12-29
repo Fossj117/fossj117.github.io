@@ -304,6 +304,115 @@ body.dark-mode .site-footer {
 }
 
 /**
+ * Reflections: titled note chunks inside a post, written as
+ *
+ *   <div class="reflection" id="slug">
+ *
+ *   ### Title
+ *
+ *   ...markdown...
+ *
+ *   </div>
+ *
+ * The id is the slug that links point to, e.g. [text](#slug). The reflection
+ * a link lands on is highlighted via :target.
+ */
+.reflection {
+    margin: $spacing-unit 0;
+    padding: $spacing-unit * 0.6 $spacing-unit * 0.8;
+    border: 1px solid $grey-color-light;
+    border-radius: 6px;
+    background-color: rgba($brand-color, 0.04);
+    scroll-margin-top: $spacing-unit * 0.5;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+
+    @include media-query($on-palm) {
+        padding: $spacing-unit * 0.5;
+    }
+
+    > :first-child {
+        margin-top: 0;
+    }
+
+    > :last-child {
+        margin-bottom: 0;
+    }
+
+    // The title is whichever heading opens the reflection
+    > h1:first-child,
+    > h2:first-child,
+    > h3:first-child,
+    > h4:first-child,
+    > h5:first-child,
+    > h6:first-child {
+        font-size: 21px;
+        font-weight: 500;
+        line-height: 1.3;
+    }
+
+    // Collapsing: assets/js/reflections.js wraps the title in this button.
+    // The caret points down when the card is open, sideways when collapsed.
+    .reflection-toggle {
+        display: flex;
+        align-items: flex-start;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        background: none;
+        color: inherit;
+        font: inherit;
+        text-align: left;
+        cursor: pointer;
+
+        &::before {
+            content: "";
+            flex: none;
+            margin: 0.35em 0.5em 0 0; // centres the caret on the first line
+            border-style: solid;
+            border-width: 0.3em 0 0.3em 0.45em;
+            border-color: transparent transparent transparent currentColor;
+            opacity: 0.5;
+            transform: rotate(90deg);
+            transition: transform 0.15s ease, opacity 0.15s ease;
+        }
+
+        &:hover::before {
+            opacity: 0.9;
+        }
+    }
+
+    &.is-collapsed {
+        > :not(:first-child) {
+            display: none;
+        }
+
+        > :first-child {
+            margin-bottom: 0;
+        }
+
+        .reflection-toggle::before {
+            transform: rotate(0deg);
+        }
+    }
+
+    &:target {
+        border-color: $brand-color;
+        background-color: rgba($brand-color, 0.1);
+    }
+}
+
+body.dark-mode .reflection {
+    border-color: lighten($background-color-dark, 14%);
+    background-color: rgba($brand-color-dark, 0.06);
+
+    &:target {
+        border-color: $brand-color-dark;
+        background-color: rgba($brand-color-dark, 0.15);
+    }
+}
+
+/**
  * Ride Reports
  */
 .ride-report-content {
